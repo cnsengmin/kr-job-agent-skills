@@ -1,0 +1,16 @@
+# 개인정보가 들어가는 파일은 저장소에 넣지 않는다
+.kr-job/
+profile.md
+voice.md
+applications.md
+postings/
+drafts/
+source/
+*.hwp
+*.hwpx
+*.docx
+*.pdf
+.env
+.env.*
+__pycache__/
+*.pyc

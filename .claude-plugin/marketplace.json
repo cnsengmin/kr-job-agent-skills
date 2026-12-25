@@ -1,0 +1,11 @@
+{
+  "name": "kr-job-agent-skills",
+  "owner": { "name": "kr-job-agent-skills contributors" },
+  "plugins": [
+    {
+      "name": "kr-job-agent",
+      "source": "./",
+      "description": "한국 구직 에이전트 스킬 8종"
+    }
+  ]
+}

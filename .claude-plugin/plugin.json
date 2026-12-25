@@ -1,0 +1,7 @@
+{
+  "name": "kr-job-agent",
+  "version": "0.1.0",
+  "description": "한국 구직 에이전트 스킬: 알바몬·잡코리아·사람인 공고 비교, 한국식 이력서·자기소개서, 공고별 맞춤 수정, 제출 전 점검",
+  "license": "MIT",
+  "keywords": ["job-search", "resume", "korean", "albamon", "jobkorea", "saramin", "cover-letter"]
+}
