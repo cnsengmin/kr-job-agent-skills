@@ -44,14 +44,14 @@ Claude Code용으로 썼지만 `SKILL.md` 를 읽는 다른 에이전트(Codex, 
 ### Claude Code 플러그인
 
 ```
-/plugin marketplace add <GitHub 사용자>/kr-job-agent-skills
+/plugin marketplace add cnsengmin/kr-job-agent-skills
 /plugin install kr-job-agent@kr-job-agent-skills
 ```
 
 ### skills CLI
 
 ```
-npx skills add <GitHub 사용자>/kr-job-agent-skills
+npx skills add cnsengmin/kr-job-agent-skills
 ```
 
 ### 직접 복사
@@ -60,13 +60,13 @@ npx skills add <GitHub 사용자>/kr-job-agent-skills
 
 ```bash
 # macOS·Linux
-git clone https://github.com/<GitHub 사용자>/kr-job-agent-skills ~/kr-job-agent-skills
+git clone https://github.com/cnsengmin/kr-job-agent-skills ~/kr-job-agent-skills
 for d in ~/kr-job-agent-skills/skills/*/; do ln -s "$d" ~/.claude/skills/; done
 ```
 
 ```powershell
 # Windows (정션)
-git clone https://github.com/<GitHub 사용자>/kr-job-agent-skills "$HOME\kr-job-agent-skills"
+git clone https://github.com/cnsengmin/kr-job-agent-skills "$HOME\kr-job-agent-skills"
 Get-ChildItem "$HOME\kr-job-agent-skills\skills" -Directory | ForEach-Object {
   New-Item -ItemType Junction -Path "$HOME\.claude\skills\$($_.Name)" -Target $_.FullName
 }
